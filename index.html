@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>沖縄市一番街 活性化企画 — 資料一覧</title>
+<style>
+  :root {
+    --navy: #1F2A44; --coral: #E8553F; --teal: #0E7C7B;
+    --sand: #F7F3EA; --text: #2B2B2B; --muted: #6B6B6B;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: var(--sand); color: var(--text); min-height: 100vh;
+    font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+    display: flex; flex-direction: column;
+  }
+  header {
+    background: var(--navy); color: #fff; padding: 56px 24px 48px;
+    border-left: 12px solid var(--coral);
+  }
+  header .inner { max-width: 880px; margin: 0 auto; }
+  header h1 { font-size: 30px; margin-bottom: 10px; }
+  header p { color: #F0C9A8; font-size: 15px; }
+  main { flex: 1; max-width: 880px; margin: 0 auto; padding: 40px 24px 56px; width: 100%; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  @media (max-width: 640px) { .cards { grid-template-columns: 1fr; } }
+  a.card {
+    display: block; background: #fff; padding: 28px 30px; text-decoration: none;
+    color: var(--text); border-top: 6px solid var(--teal);
+    box-shadow: 0 2px 8px rgba(0,0,0,.06); transition: transform .15s, box-shadow .15s;
+  }
+  a.card:hover { transform: translateY(-3px); box-shadow: 0 6px 16px rgba(0,0,0,.12); }
+  a.card.slides { border-top-color: var(--coral); }
+  a.card .kind { font-size: 12px; font-weight: bold; color: var(--teal); letter-spacing: .08em; }
+  a.card.slides .kind { color: var(--coral); }
+  a.card h2 { font-size: 20px; color: var(--navy); margin: 8px 0 10px; }
+  a.card p { font-size: 13.5px; color: var(--muted); line-height: 1.8; }
+  .files { margin-top: 40px; background: #fff; padding: 22px 28px; }
+  .files h3 { font-size: 15px; color: var(--navy); margin-bottom: 10px; }
+  .files ul { padding-left: 22px; font-size: 14px; line-height: 2; }
+  .files a { color: var(--teal); }
+  .files a:hover { color: var(--coral); }
+  footer {
+    background: var(--navy); color: #AAB4C8; text-align: center;
+    padding: 22px 24px; font-size: 13px; line-height: 1.9;
+  }
+  footer a { color: #F0C9A8; text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  footer .robot { font-size: 15px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <h1>沖縄市一番街 活性化企画</h1>
+    <p>「文化と挑戦の街」への再定義と、沖縄そばによる昼の賑わい創出 — 資料一覧</p>
+  </div>
+</header>
+
+<main>
+  <div class="cards">
+    <a class="card" href="一番街活性化企画案.html">
+      <span class="kind">企画書(本編)</span>
+      <h2>一番街活性化企画案</h2>
+      <p>現状調査・課題整理から、SWOT・3C・STP・4Pのマーケティング分析、短期〜長期の活性化策、沖縄そば施策、KPIまでをまとめた本編ドキュメント。参考情報源13件へのリンク付き。</p>
+    </a>
+    <a class="card slides" href="一番街活性化スライド.html">
+      <span class="kind">スライド(全14枚)</span>
+      <h2>一番街活性化スライド</h2>
+      <p>企画案を提案用に再構成したプレゼンテーション版。矢印キーまたは画面下のボタンで操作できます。データ出典・うるま市事例などのリンク付き。</p>
+    </a>
+  </div>
+
+  <div class="files">
+    <h3>配布用ファイル(同フォルダ内)</h3>
+    <ul>
+      <li><a href="一番街活性化企画案.docx">一番街活性化企画案.docx</a> — Word版(提出用)</li>
+      <li><a href="一番街活性化企画案.pptx">一番街活性化企画案.pptx</a> — PowerPoint版(プレゼン用)</li>
+      <li><a href="一番街活性化企画案.md">一番街活性化企画案.md</a> — Markdown版(編集用)</li>
+    </ul>
+  </div>
+</main>
+
+<footer>
+  <div class="robot">🤖</div>
+  この企画案・スライド・本ページは <a href="https://claude.com/claude-code">Claude Code</a>(Anthropic)を使用して作成されました。<br>
+  Generated with Claude Code — 2026年6月
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>沖縄市一番街 活性化企画案(スライド)</title>
+<style>
+  :root {
+    --navy: #1F2A44; --coral: #E8553F; --teal: #0E7C7B; --blue: #2E6FA3;
+    --amber: #C98A2D; --wred: #9C3D2E; --sand: #F7F3EA; --text: #2B2B2B; --muted: #6B6B6B;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: #2a2a2e; font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+    color: var(--text); display: flex; flex-direction: column; align-items: center;
+    min-height: 100vh; justify-content: center;
+  }
+  .deck { width: min(96vw, calc(92vh * 16 / 9)); }
+  .slide {
+    display: none; aspect-ratio: 16 / 9; background: var(--sand);
+    padding: 3.2% 4%; position: relative; overflow: hidden;
+    font-size: clamp(9px, 1.35vw, 17px); line-height: 1.55;
+  }
+  .slide.active { display: block; }
+  .slide.dark { background: var(--navy); color: #fff; border-left: 1.6% solid var(--coral); }
+  h1.slide-title {
+    font-size: 1.65em; color: var(--navy); margin-bottom: 1.2em;
+    padding-left: .55em; border-left: .42em solid var(--coral);
+  }
+  .dark h1, .dark h2 { color: #fff; border: none; padding-left: 0; }
+  .cards { display: grid; gap: 2%; }
+  .c3 { grid-template-columns: repeat(3, 1fr); }
+  .c2 { grid-template-columns: repeat(2, 1fr); }
+  .c4 { grid-template-columns: repeat(4, 1fr); }
+  .card { background: #fff; padding: 4% 5%; }
+  .big { font-size: 1.9em; font-weight: bold; color: var(--teal); }
+  .big.blue { color: var(--blue); } .big.red { color: var(--wred); }
+  .small { font-size: .82em; color: var(--text); margin-top: .4em; }
+  .num {
+    display: inline-flex; width: 1.9em; height: 1.9em; border-radius: 50%;
+    background: var(--coral); color: #fff; font-weight: bold;
+    align-items: center; justify-content: center; flex: none;
+  }
+  .num.navy { background: var(--navy); }
+  .row { display: flex; align-items: center; gap: 1em; background: #fff; padding: .7em 1em; margin-bottom: .7em; }
+  .row b.w { flex: 0 0 11em; color: var(--navy); }
+  .bar { color: #fff; font-weight: bold; padding: .35em .8em; }
+  .callout { background: var(--navy); color: #fff; padding: 1em 1.4em; margin-top: 1em; }
+  .callout .hl { color: #F0C9A8; font-weight: bold; }
+  ul { padding-left: 1.3em; }
+  li { margin: .25em 0; }
+  .muted { color: var(--muted); }
+  .pageno { position: absolute; right: 1.5%; bottom: 2%; font-size: .7em; color: var(--muted); }
+  .accent-left { border-left: .5em solid var(--teal); }
+  a { color: var(--teal); }
+  .dark a { color: #9FD8D4; }
+  .src { font-size: .68em; color: var(--muted); position: absolute; left: 4%; bottom: 2%; }
+  .src a { color: var(--muted); }
+  .controls {
+    margin-top: 12px; display: flex; gap: 10px; align-items: center; color: #ccc; font-size: 14px;
+  }
+  .controls button {
+    background: var(--coral); border: none; color: #fff; padding: 8px 18px;
+    font-size: 14px; cursor: pointer; border-radius: 4px; font-family: inherit;
+  }
+  .controls button:hover { background: #d04830; }
+</style>
+</head>
+<body>
+<div class="deck">
+
+<section class="slide dark active" style="display:flex; flex-direction:column; justify-content:center;">
+  <h1 style="font-size:2.4em; margin-bottom:.4em;">沖縄市一番街 活性化企画案</h1>
+  <p style="color:#F0C9A8; font-size:1.1em;">「文化と挑戦の街」への再定義と、沖縄そばによる昼の賑わい創出</p>
+  <p style="color:#AAB4C8; margin-top:4em;">2026年6月11日</p>
+</section>
+
+<section class="slide">
+  <h1 class="slide-title">一番街の現状 ── 中部最大の商業地からシャッター通りへ</h1>
+  <div class="cards c3">
+    <div class="card"><div class="big">1975年</div><div class="small">沖縄初のアーケード商店街として開業</div></div>
+    <div class="card"><div class="big">約300m</div><div class="small">アーケードが続く通り。中部最大の商業地として繁栄</div></div>
+    <div class="card"><div class="big">1990年代</div><div class="small">空き店舗が急増し「シャッター通り」と呼ばれる状態に</div></div>
+  </div>
+  <p style="font-weight:bold; color:var(--navy); margin:1.2em 0 .6em;">衰退の構造的要因</p>
+  <div class="cards c3">
+    <div class="card"><span class="num">1</span> <b style="color:var(--navy)">郊外大型商業施設の台頭</b><div class="small muted">イオンモール沖縄ライカム等に購買力が流出</div></div>
+    <div class="card"><span class="num">2</span> <b style="color:var(--navy)">モータリゼーション</b><div class="small muted">本土復帰後に車社会化。「歩く買い物」が衰退</div></div>
+    <div class="card"><span class="num">3</span> <b style="color:var(--navy)">基地縮小に伴う顧客減</b><div class="small muted">米軍関係の消費が段階的に減少</div></div>
+  </div>
+  <div class="pageno">2</div>
+</section>
+
+<section class="slide">
+  <h1 class="slide-title">データで見る現状(2022年・<a href="https://ryukyushimpo.jp/news/region/entry-3599206.html">琉球新報調査</a>)</h1>
+  <div class="cards c4">
+    <div class="card"><div class="big">764店舗</div><div class="small">中心市街地の店舗数</div></div>
+    <div class="card"><div class="big">121店舗</div><div class="small">空き店舗数(10年前比 約20%減)</div></div>
+    <div class="card"><div class="big blue">+5%</div><div class="small">営業店舗数の増加(10年前比)</div></div>
+    <div class="card"><div class="big red">+21%</div><div class="small">倉庫・車庫化した店舗の増加</div></div>
+  </div>
+  <div class="callout" style="margin-top:2em;">
+    <div style="font-size:1.15em; font-weight:bold;">ボトルネックは「出店したい人はいるのに、貸せる物件がない」こと</div>
+    <div style="color:#CADCFC; font-size:.85em; margin-top:.4em;">所有者不明・老朽化による修繕費負担・貸す意思なし、が貸し渋りの三大要因</div>
+  </div>
+  <div class="pageno">3</div>
+</section>
+
+<section class="slide">
+  <h1 class="slide-title">課題の整理(優先度順)</h1>
+  <div class="row"><span class="num">1</span><b class="w">昼間の空白</b><span>夜の飲食客と昼の空間が分断され、昼に「来る理由」がない</span></div>
+  <div class="row"><span class="num navy">2</span><b class="w">物件の流動性</b><span>需要はあるのに貸せない(所有者不明・老朽化・貸す意思なし)</span></div>
+  <div class="row"><span class="num navy">3</span><b class="w">担い手の高齢化</b><span>廃業=空き店舗化の連鎖。事業承継の仕組みがない</span></div>
+  <div class="row"><span class="num navy">4</span><b class="w">定住人口の減少</b><span>中心部の人口が郊外へ流出し、日常の買い物客が細る</span></div>
+  <div class="pageno">4</div>
+</section>
+
+<section class="slide">
+  <h1 class="slide-title">SWOT分析</h1>
+  <div class="cards c2" style="font-size:.86em;">
+    <div class="card" style="padding:0;"><div class="bar" style="background:var(--teal)">強み(Strengths)</div>
+      <ul style="padding:0.6em 0.6em 0.6em 1.8em;"><li>沖縄初のアーケード商店街という歴史性</li><li>チャンプルー文化・音楽の街ブランド</li><li>夜の飲食需要(居酒屋・バーの集積)</li><li>KSAの実績と人材流入・低賃料</li></ul></div>
+    <div class="card" style="padding:0;"><div class="bar" style="background:var(--wred)">弱み(Weaknesses)</div>
+      <ul style="padding:0.6em 0.6em 0.6em 1.8em;"><li>昼間の人通りの少なさ・昼夜の断絶</li><li>店主の高齢化と後継者不足</li><li>空き店舗・貸し渋り(所有者不明・老朽化)</li><li>中心市街地の定住人口減少</li></ul></div>
+    <div class="card" style="padding:0;"><div class="bar" style="background:var(--blue)">機会(Opportunities)</div>
+      <ul style="padding:0.6em 0.6em 0.6em 1.8em;"><li>沖縄アリーナ来場者の取り込み</li><li>出店需要は増加傾向</li><li>インバウンドの「ディープな沖縄」志向</li><li>中心市街地活性化の行政支援</li></ul></div>
+    <div class="card" style="padding:0;"><div class="bar" style="background:var(--amber)">脅威(Threats)</div>
+      <ul style="padding:0.6em 0.6em 0.6em 1.8em;"><li>郊外大型商業施設への購買流出</li><li>車社会の定着(通過される街)</li><li>建物老朽化・相続問題の深刻化</li><li>那覇・北谷など競合エリアへの観光集中</li></ul></div>
+  </div>
+  <div class="pageno">5</div>
+</section>
+
+<section class="slide">
+  <h1 class="slide-title">クロスSWOT ── 戦略の3つの軸</h1>
+  <div class="row" style="border-left:.5em solid var(--teal); padding:1.2em 1em;"><b class="w" style="flex-basis:8em;">強み × 機会</b><span>夜の賑わいとスタートアップ人材を「昼」に引き込む。沖縄アリーナ来場者を試合前後に商店街へ回遊させる</span></div>
+  <div class="row" style="border-left:.5em solid var(--blue); padding:1.2em 1em;"><b class="w" style="flex-basis:8em;">弱み × 機会</b><span>高い出店需要を使って空き店舗・承継問題を解く(サブリース、継業マッチング)</span></div>
+  <div class="row" style="border-left:.5em solid var(--coral); padding:1.2em 1em;"><b class="w" style="flex-basis:8em;">強み × 脅威</b><span>郊外モールと同じ土俵(品揃え・利便性)では戦わず、「コザでしか体験できないこと」に特化する</span></div>
+  <div class="pageno">6</div>
+</section>
+
+<section class="slide">
+  <h1 class="slide-title">ターゲットとポジショニング(3C / STP / 4P)</h1>
+  <div class="cards c2">
+    <div class="card">
+      <b style="color:var(--teal)">狙う顧客</b>
+      <ul style="font-size:.9em; margin-top:.5em;">
+        <li>2回目以降の沖縄リピーター観光客</li><li>音楽・カルチャー好き</li>
+        <li>起業家・ノマドワーカー(KSA経由)</li><li>沖縄アリーナ来場者</li>
+        <li>周辺住民(昼のランチ・日常使い)</li>
+      </ul>
+      <p class="muted" style="font-size:.78em; font-style:italic; margin-top:1em;">競合の郊外モールが満たせない「体験」を求める層に絞る</p>
+    </div>
+    <div>
+      <div style="background:var(--navy); color:#fff; padding:1.2em 1.4em; font-size:1.15em; font-weight:bold;">「買い物の街」から<br>「文化と挑戦の街」へ</div>
+      <div style="margin-top:.8em; font-size:.85em;">
+        <div class="row" style="margin-bottom:.45em;"><b style="color:var(--coral); flex:0 0 6.5em;">Product</b><span>物販より体験と場</span></div>
+        <div class="row" style="margin-bottom:.45em;"><b style="color:var(--coral); flex:0 0 6.5em;">Price</b><span>初期費用ほぼゼロの出店</span></div>
+        <div class="row" style="margin-bottom:.45em;"><b style="color:var(--coral); flex:0 0 6.5em;">Place</b><span>全天候アーケード=屋根のある広場</span></div>
+        <div class="row" style="margin-bottom:0;"><b style="color:var(--coral); flex:0 0 6.5em;">Promotion</b><span>コザらしさ発信・アリーナ連携</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="pageno">7</div>
+</section>
+
+<section class="slide">
+  <h1 class="slide-title">活性化策ロードマップ(全体)</h1>
+  <div class="cards c3" style="font-size:.85em;">
+    <div>
+      <div class="bar" style="background:var(--teal); text-align:center;">短期(〜1年)</div>
+      <div class="card" style="margin-top:.6em;"><b style="color:var(--navy)">二毛作営業</b><div class="small muted">居酒屋の昼間スペースをランチ・カフェに</div></div>
+      <div class="card" style="margin-top:.6em;"><b style="color:var(--navy)">アリーナ連携</b><div class="small muted">試合前マルシェ・セット券・シャトル動線</div></div>
+      <div class="card" style="margin-top:.6em;"><b style="color:var(--navy)">週末チャレンジショップ</b><div class="small muted">空き店舗をサブリースし日替わり出店</div></div>
+    </div>
+    <div>
+      <div class="bar" style="background:var(--blue); text-align:center;">中期(1〜3年)</div>
+      <div class="card" style="margin-top:.6em;"><b style="color:var(--navy)">空き店舗バンク+サブリース</b><div class="small muted">貸主リスクをまちづくり会社が引き受け</div></div>
+      <div class="card" style="margin-top:.6em;"><b style="color:var(--navy)">継業マッチング</b><div class="small muted">廃業を「承継」に変える。KSAが受け皿</div></div>
+      <div class="card" style="margin-top:.6em;"><b style="color:var(--navy)">昼間人口の創出</b><div class="small muted">コワーキング・サテライト教室に転用</div></div>
+    </div>
+    <div>
+      <div class="bar" style="background:var(--navy); text-align:center;">長期(3年〜)</div>
+      <div class="card" style="margin-top:.6em;"><b style="color:var(--navy)">居住の回復</b><div class="small muted">2階以上・空き家を住居やゲストハウスに</div></div>
+      <div class="card" style="margin-top:.6em;"><b style="color:var(--navy)">ブランド統合</b><div class="small muted">音楽×挑戦の物語を束ねた観光商品化</div></div>
+    </div>
+  </div>
+  <div class="pageno">8</div>
+</section>
+
+<section class="slide">
+  <h1 class="slide-title">先行事例 ── うるま市「沖縄そばのまち」</h1>
+  <div class="row" style="background:transparent;"><span class="num" style="font-size:.8em;">●</span><b class="w" style="flex-basis:9em;">2025年6〜8月</b><span>第1回沖縄そばスタンプラリー開催。店舗間交流が生まれる</span></div>
+  <div class="row" style="background:transparent;"><span class="num" style="font-size:.8em;">●</span><b class="w" style="flex-basis:9em;">2026年5月1日</b><span>市内16店舗で「うるま市沖縄そば連合会」発足(<a href="https://news.yahoo.co.jp/articles/08b0d79e3b55028b0bae26888d12629e85177621">RBC琉球放送</a>)</span></div>
+  <div class="row" style="background:transparent;"><span class="num" style="font-size:.8em;">●</span><b class="w" style="flex-basis:9em;">2026年6月3日</b><span>「沖縄そばのまち宣言」。メディア露出で一気に認知拡大(<a href="https://www.okinawatimes.co.jp/articles/-/1855617">沖縄タイムス</a>)</span></div>
+  <div class="row" style="background:transparent;"><span class="num" style="font-size:.8em;">●</span><b class="w" style="flex-basis:9em;">今後</b><span>10/17「沖縄そばの日」イベント、店主トレーディングカード作成</span></div>
+  <div class="card" style="margin-top:1em; font-size:.85em;">
+    <b style="color:var(--teal)">学べる点:</b> ①横連携は低コストで始められる ②軽い企画(スタンプラリー)が組織化の入口になる ③「宣言」の広報効果。うるま市は専門店40店超で県内2位の集積
+  </div>
+  <div class="pageno">9</div>
+</section>
+
+<section class="slide">
+  <h1 class="slide-title">沖縄市の沖縄そば資源</h1>
+  <div class="cards c2">
+    <div class="card accent-left"><b style="color:var(--navy)"><a href="https://fbum801.gorp.jp/" style="color:inherit;">我部祖河食堂 コザ店</a></b><div class="small">昭和41年創業「元祖ソーキそば」の系譜を引く老舗</div></div>
+    <div class="card accent-left"><b style="color:var(--navy)">根夢(安慶田)</b><div class="small">「三代目沖縄そば王」受賞店。ミックスそばが看板</div></div>
+    <div class="card accent-left"><b style="color:var(--navy)">なーざと家(宮里)</b><div class="small">元祖ドカツオ出汁。濃厚かつおスープに固定ファン</div></div>
+    <div class="card accent-left"><b style="color:var(--navy)">上原ぜんざい(諸見里)</b><div class="small">ぜんざい店ながらそばの評価も高い実力店</div></div>
+  </div>
+  <div class="callout"><span class="hl">課題:</span> 店が市内に分散し「そばの街」としての面的な見せ方ができていない。一番街・中心市街地との結びつきも弱い。</div>
+  <div class="src">出典: <a href="https://www.kozaweb.jp/featurePages/show/222">コザウェブ 沖縄そば特集</a> / <a href="https://suba.okinawa/subaya/area/okinawa">沖縄そばポータル『すば』</a></div>
+  <div class="pageno">10</div>
+</section>
+
+<section class="slide">
+  <h1 class="slide-title">なぜ「沖縄そば」が一番街の課題に効くのか</h1>
+  <p style="font-size:.9em; margin-bottom:1em;">沖縄そばは本質的に「昼の食文化」。一番街最大の弱点である昼間の空白と、時間帯がぴったり噛み合う。</p>
+  <div class="row" style="gap:.8em;"><b style="color:var(--wred); flex:0 0 13em;">昼間の空白</b><span style="color:var(--coral); font-weight:bold;">→</span><span style="font-size:.9em;">ランチ需要の中心であるそばが、昼に「来る理由」を作る</span></div>
+  <div class="row" style="gap:.8em;"><b style="color:var(--wred); flex:0 0 13em;">居酒屋の昼間スペース</b><span style="color:var(--coral); font-weight:bold;">→</span><span style="font-size:.9em;">昼そばの間借り出店=「二毛作営業」の具体的な中身になる</span></div>
+  <div class="row" style="gap:.8em;"><b style="color:var(--wred); flex:0 0 13em;">店主の高齢化</b><span style="color:var(--coral); font-weight:bold;">→</span><span style="font-size:.9em;">屋号・レシピ・常連ごと引き継ぐ「継業」と相性が良い</span></div>
+  <div class="row" style="gap:.8em;"><b style="color:var(--wred); flex:0 0 13em;">観光客のディープ志向</b><span style="color:var(--coral); font-weight:bold;">→</span><span style="font-size:.9em;">国際通りにない「地元の味」として老舗そばを訴求できる</span></div>
+  <div style="background:var(--teal); color:#fff; font-weight:bold; padding:.8em 1.2em; margin-top:.8em; font-size:.9em;">さらに、夜の飲食街と接続した深夜の「〆そば」は、那覇ともうるまとも被らない一番街だけのポジション</div>
+  <div class="pageno">11</div>
+</section>
+
+<section class="slide">
+  <h1 class="slide-title">沖縄そば活性化策ロードマップ</h1>
+  <div class="cards c3" style="font-size:.85em;">
+    <div>
+      <div class="bar" style="background:var(--teal); text-align:center;">短期(半年〜1年)</div>
+      <div class="card" style="margin-top:.6em;"><b style="color:var(--navy)">「コザそば会」結成</b><div class="small muted">10〜15店でデジタルスタンプラリー。開発はKSAに委託</div></div>
+      <div class="card" style="margin-top:.6em;"><b style="color:var(--navy)">昼そば二毛作</b><div class="small muted">居酒屋の昼間に老舗の2号店や若手が間借り出店</div></div>
+      <div class="card" style="margin-top:.6em;"><b style="color:var(--navy)">そばの日(10/17)</b><div class="small muted">うるまと「中部そば週間」として相互送客</div></div>
+    </div>
+    <div>
+      <div class="bar" style="background:var(--blue); text-align:center;">中期(1〜3年)</div>
+      <div class="card" style="margin-top:.6em;"><b style="color:var(--navy)">〆そばの名物化</b><div class="small muted">金土深夜に屋台・深夜営業店。夜文化と一体で発信</div></div>
+      <div class="card" style="margin-top:.6em;"><b style="color:var(--navy)">そば継業バンク</b><div class="small muted">味と屋号ごと若手に承継。KSA人材が受け皿</div></div>
+      <div class="card" style="margin-top:.6em;"><b style="color:var(--navy)">チャレンジそば店舗</b><div class="small muted">週替わり店主の共同そば店で独立前のテスト出店</div></div>
+    </div>
+    <div>
+      <div class="bar" style="background:var(--navy); text-align:center;">長期(3年〜)</div>
+      <div class="card" style="margin-top:.6em;"><b style="color:var(--navy)">中部そば街道</b><div class="small muted">うるま市と広域連携し「そば巡りルート」を形成</div></div>
+      <div class="card" style="margin-top:.6em;"><b style="color:var(--navy)">製麺・出汁の体験観光</b><div class="small muted">そば打ち体験・食べ比べをインバウンド商品に</div></div>
+    </div>
+  </div>
+  <div class="pageno">12</div>
+</section>
+
+<section class="slide">
+  <h1 class="slide-title">成果指標(KPI)と留意点</h1>
+  <div class="cards c2">
+    <div class="card">
+      <b style="color:var(--teal)">KPI</b>
+      <ul style="font-size:.85em; margin-top:.5em;">
+        <li>昼間(11〜15時)の歩行者通行量</li><li>空き店舗数と「貸出可能」物件数</li>
+        <li>新規出店数と3年生存率</li><li>二毛作・チャレンジ店舗からの独立開業数</li>
+        <li>継業成立件数</li><li>スタンプラリー参加者数・周遊店舗数</li>
+        <li>〆そば提供店の深夜売上</li><li>アリーナイベント日の商店街売上</li>
+      </ul>
+    </div>
+    <div>
+      <div class="card"><b style="color:var(--coral)">二番煎じを避ける</b>
+        <div class="small">うるま市は結成・宣言済みで先行。沖縄市は「〆そば×夜文化」と「起業・継業の仕組み」で差別化し、広域では連携する二段構えで臨む。</div></div>
+      <div class="card" style="margin-top:.8em;"><b style="color:var(--coral)">店主主導で進める</b>
+        <div class="small">連合会づくりは行政主導より店主主導が長続きする(うるまも自然発生)。市・商工会議所は事務局・補助金・広報の後方支援に徹する。</div></div>
+    </div>
+  </div>
+  <div class="pageno">13</div>
+</section>
+
+<section class="slide dark">
+  <h1 style="font-size:1.9em; margin-bottom:1.2em;">まとめ</h1>
+  <div style="display:flex; gap:1em; margin-bottom:1.4em;"><span class="num">1</span>
+    <div><b style="font-size:1.1em;">昔に戻すのではなく、再定義する</b>
+    <div style="color:#AAB4C8; font-size:.85em;">目指すのは物販商店街の復活ではなく「文化と挑戦の街」。夜の賑わいとKSAという動き出した流れを昼につなぎ直す</div></div></div>
+  <div style="display:flex; gap:1em; margin-bottom:1.4em;"><span class="num">2</span>
+    <div><b style="font-size:1.1em;">沖縄そばで「昼」を埋める</b>
+    <div style="color:#AAB4C8; font-size:.85em;">そばは昼の食文化。二毛作営業・コザそば会・〆そばで、一番街最大の弱点である昼間の空白を埋める</div></div></div>
+  <div style="display:flex; gap:1em;"><span class="num">3</span>
+    <div><b style="font-size:1.1em;">うるまと競わず、中部で束ねる</b>
+    <div style="color:#AAB4C8; font-size:.85em;">差別化(夜×そば、起業・継業)と広域連携(中部そば街道)の二段構えで、那覇に並ぶ「そばの中部圏」をつくる</div></div></div>
+</section>
+
+</div>
+
+<div class="controls">
+  <button id="prev" aria-label="前のスライド">← 前へ</button>
+  <span id="counter">1 / 14</span>
+  <button id="next" aria-label="次のスライド">次へ →</button>
+  <span style="margin-left:8px; font-size:12px;">(矢印キーでも操作できます)</span>
+</div>
+<p style="margin-top:8px; font-size:12px; color:#999;">
+  <a href="index.html" style="color:#F0C9A8;">← 資料一覧に戻る</a> ｜
+  本資料は <a href="https://claude.com/claude-code" style="color:#F0C9A8;">Claude Code</a>(Anthropic)を使用して作成されました
+</p>
+
+<script>
+const slides = document.querySelectorAll(".slide");
+let cur = 0;
+function show(i) {
+  cur = Math.max(0, Math.min(slides.length - 1, i));
+  slides.forEach((s, j) => s.classList.toggle("active", j === cur));
+  document.getElementById("counter").textContent = (cur + 1) + " / " + slides.length;
+}
+document.getElementById("prev").addEventListener("click", () => show(cur - 1));
+document.getElementById("next").addEventListener("click", () => show(cur + 1));
+document.addEventListener("keydown", e => {
+  if (e.key === "ArrowRight" || e.key === "PageDown" || e.key === " ") show(cur + 1);
+  if (e.key === "ArrowLeft" || e.key === "PageUp") show(cur - 1);
+});
+</script>
+</body>
+</html>
